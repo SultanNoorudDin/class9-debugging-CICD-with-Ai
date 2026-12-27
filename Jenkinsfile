@@ -2,9 +2,10 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "codewithsultan/class9-debugging-CICD-with-Ai"
+        DOCKER_IMAGE = "codewithsultan/class9-debugging-cicd-with-ai"
         IMAGE_TAG = "${BUILD_NUMBER}"
     }
+
 
     stages {
         stage('Checkout') {
