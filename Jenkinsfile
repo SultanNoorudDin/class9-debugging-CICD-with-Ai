@@ -38,7 +38,7 @@ pipeline {
                     steps {
                         sh '''
                             . venv/bin/activate
-                            pytest --junitxml=results.xml
+                            python -m pytest --junitxml=results.xml
                         '''
                     }
                     post {
