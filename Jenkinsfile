@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "YOUR_DOCKERHUB_USERNAME/class9-flask-app"
+        DOCKER_IMAGE = "codewithsultan/class9-debugging-CICD-with-Ai"
         IMAGE_TAG = "${BUILD_NUMBER}"
     }
 
